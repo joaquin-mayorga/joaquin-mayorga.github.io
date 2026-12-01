@@ -6,6 +6,4 @@ layout: single
 excerpt: "Noticias."
 ---
 
-*Semana del 15 de noviembre*
-
-[Kyla Scanlon](https://www.youtube.com/shorts/QPhW35hcypw): 
+26-12-01: [10 Democrats Join Republicans to Give Trump Judge Lifetime Seat](https://newrepublic.com/post/218457/10-senate-democrats-join-republicans-confirm-trump-judge-lifetime-seat)
