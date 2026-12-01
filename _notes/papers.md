@@ -12,11 +12,14 @@ excerpt: "Papers."
 
 [Dixit (1992)](https://www.aeaweb.org/articles?id=10.1257/jep.6.1.107), *Investment and Hysteresis*
 
+<!-- Still ongoing. 
+[Herrendorf, Rogerson, and Valentinyi (2014)](https://www.sciencedirect.com/science/chapter/handbook/pii/B9780444535405000069), *Growth and Structural Transformation*<br>
+- Structural transformation is "the reallocation of economic activity across the broad sectors agriculture, manufacturing, and services."
+- Three measures to measure structural transformation: employment shares, value added shares, and final consumption expenditure shares.
+-->
+
 [Just and Zilberman (1983)](https://www.jstor.org/stable/2662653), *Stochastic Structure, Farm Size and Technology Adoption in Developing Agriculture*
 - Farmers choose the share of land under old and new agricultural technology. Output per unit of land depends on the mean and variance the old and new technologies. The optimal allocation of land to old and new technologies depends on interactions between relative risk aversion and variance-covariance of new and old technologies.
 <!-- Not sharp despite the interesting setup -->
 
-[Herrendorf, Rogerson, and Valentinyi (2014)](https://www.sciencedirect.com/science/chapter/handbook/pii/B9780444535405000069), *Growth and Structural Transformation*<br>
-- Structural transformation is "the reallocation of economic activity across the broad sectors agriculture, manufacturing, and services."
-- Three measures to measure structural transformation: employment shares, value added shares, and final consumption expenditure shares.
-
+[Lybbert, Barret and McPeak (2007)](https://www.sciencedirect.com/science/article/pii/S0305750X0600218X), *Bayesian Herders: Updating of Rainfall Beliefs in Response to External Forecasts*
