@@ -15,10 +15,13 @@
   }
 
   a {
-    text-decoration: underline;
+    color: var(--global-text-color);
+    text-decoration: none;
+    border-bottom: 1px solid var(--global-dark-border-color);
 
     &:hover {
-      text-decoration: underline;
+      color: var(--global-base-color);
+      border-bottom-color: var(--global-base-color);
 
       img {
         box-shadow: 0 0 10px rgba(#000, 0.25);
@@ -40,7 +43,9 @@
 }
 
 .archive__item-title {
-  margin-bottom: 0.25em;
+  margin-bottom: 0.15em;
+  font-size: $type-size-5;
+  font-weight: 600;
   font-family: $sans-serif-narrow;
 
   a + a {
@@ -80,7 +85,7 @@
   }
 
   .archive__item-title {
-    text-decoration: underline;
+    color: var(--global-base-color);
   }
 }
 
