@@ -5,7 +5,7 @@ last_modified_at: 2026-02-14
 layout: single
 excerpt: "Sobre el Club Aurora de Cochabamba."
 ---
-
+2026-12-03: Aurora empata con Independiente Petrolero y clasifica a torneo international. 
 
 2026-05-16: Gol de media cancha de Sanchez para victoria 2-0 frente a Tomayapo en Tarija. 
 
