@@ -6,19 +6,16 @@ layout: single
 excerpt: "Anotaciones sobre conceptos."
 ---
 
-*Vacío de poder*
+-  2026-12-07: Para revisitar luego, un [tweet](https://x.com/teortaxestex/status/2130047647516184639?a=j5pzDtoDeqQbov_SzFI&s=46).
 
-*Structural transformation* 
+Las entradas de abajo son pre diciembre 2026: 
 
-Una interesante [aplicación](https://brunomacaes.substack.com/p/a-theory-of-american-politics) del concepto de ello/yo de psicología. 
-
-*Presidencialismo* 
-
-*Moneda de reserva global* 
-
-*Cuál es el valor asintótico del bitcoin?*
-
-*Las letras de Ricardo Arjona*. Comentadas frecuentemente. Citadas? Rara vez. 
-
-*Colapso demográfico* <br>
+- *Vacío de poder*
+- *Structural transformation* 
+- Una interesante [aplicación](https://brunomacaes.substack.com/p/a-theory-of-american-politics) del concepto de ello/yo de psicología. 
+- *Presidencialismo* 
+- *Moneda de reserva global* 
+- *Cuál es el valor asintótico del bitcoin?* Nota de 2026-12-07: Cero. La respuesta está en este [paper](https://arxiv.org/abs/2106.14204). 
+- *Las letras de Ricardo Arjona*. Comentadas frecuentemente. Citadas? Rara vez. 
+- *Colapso demográfico* <br>
 [Una presentación interesante](https://www.youtube.com/watch?v=pyazJh6-6fY). 
