@@ -1,7 +1,7 @@
 ---
 title: "Club Aurora"
 date: 2026-02-12
-last_modified_at: 2026-02-14
+last_modified_at: 2026-12-07
 layout: single
 excerpt: "Sobre el Club Aurora de Cochabamba."
 ---
