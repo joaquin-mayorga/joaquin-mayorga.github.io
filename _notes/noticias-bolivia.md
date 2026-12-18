@@ -7,6 +7,6 @@ excerpt: "Lista de noticias relevantes de Boliva."
 ---
 
 Enfoque en noticias de economía. Si quieren seguir política boliviana, visiten el 
-[canal de YouTube del Fer Mayorga](https://www.youtube.com/@fermayorgau).
+[canal del Fer Mayorga en YouTube](https://www.youtube.com/@fermayorgau).
 
 
